@@ -1,0 +1,6 @@
+CC0 1.0 Universal (public domain dedication)
+Sources: OpenGameArt "Background Drones Vol. 1" (CC0), mirrored at github.com/zuujis-cc0/opengameart-music-12
+Tracks: rebel_base_loop -> mus_drone_base.ogg, temple_of_the_digital_monk_loop -> mus_drone_temple.ogg,
+        light_through_a_pale_window_loop -> mus_drone_pale.ogg
+Edits: 24s window selection, 2s equal-power crossfade loop, loudnorm -24 LUFS, libvorbis q3.
+CC0 permits redistribution without attribution; attribution given here for good practice.
