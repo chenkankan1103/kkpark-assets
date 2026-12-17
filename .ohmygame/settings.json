@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "name": "kkpark-assets",
+  "previewAutoStart": false,
+  "previewMode": "static",
+  "previewIdleMinutes": 10,
+  "kind": "general"
+}

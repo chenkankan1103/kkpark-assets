@@ -1,3 +1,9 @@
 graft/
 *.pyc
 __pycache__/
+
+# OhMyGame 本機快取（生成媒體／job 紀錄／本機設定，不入版控）
+.ohmygame/media/
+.ohmygame/jobs/
+.ohmygame/local/
+.ohmygame/build/

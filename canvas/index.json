@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "boards": [
+    {
+      "id": "32b6285d-ff31-48e9-9a31-8e293a0227e5",
+      "name": "KKPark \u7d20\u6750\u5eab\uff08\u7d19\u5a03\u5a03 / \u5834\u666f / \u97f3\u6548\uff09"
+    }
+  ],
+  "documents": [
+    {
+      "id": "ab498dcb-55a7-4b1d-9fd5-ec74687ab4b6",
+      "title": "\u7d20\u6750\u751f\u7522\u898f\u683c\uff08KKPark 3D\uff09"
+    }
+  ],
+  "mainDocumentId": "ab498dcb-55a7-4b1d-9fd5-ec74687ab4b6"
+}

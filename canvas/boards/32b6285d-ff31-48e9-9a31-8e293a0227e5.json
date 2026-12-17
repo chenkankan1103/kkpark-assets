@@ -1,0 +1,804 @@
+{
+  "version": 2,
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "nodes": [
+    {
+      "id": "1a716fec-8707-44d4-9dac-9f5d158d6f19",
+      "type": "image",
+      "position": {
+        "x": 96,
+        "y": 96
+      },
+      "title": "角色搭配試作:園區守衛斥候(PESTBOUND 色系)",
+      "data": {
+        "prompt": "Game character reference sheet, single full-body character sprite standing pose, front view, centered on flat neutral dark background, no text no UI.\n\nSubject: A lone park guard scout — young male survivor wearing a weathered brown leather jerkin over a muted olive-green linen shirt, dark gray patched trousers with rolled cuffs, scuffed worn boots, a small weathered iron helmet pushed back on short messy dark hair, an amber lantern hanging from his belt glowing warm firelight.\n\nStyle & Visual Specs:\n- Character design in high-density micro-voxel art language adapted to 2D pixel sprite: chunky readable shapes built from small visible cube-like facets, miniature sand-table diorama charm, tactile physical depth, NOT low-res chunky Minecraft, fine detailed pixelwork\n- Lighting: dawn/golden hour from upper right, low golden sun casting long soft shadow to lower left, warm golden rim-lighting on leather, hair and lantern side; soft ambient cool fill on the far side\n- Color Palette: muted weathered gritty natural — earthy grays, desaturated olive greens, weathered leather browns, aged terracotta accents — contrasted with warm incandescent firelight glow from the lantern\n- Details: worn fabric texture, stitching, belt pouches, subtle dirt smudges on boots and knees\n- Clean game asset sheet, full body visible head to feet, sharp focus, no watermark",
+        "images": [],
+        "model": {
+          "provider": "nim",
+          "id": "google/nano-banana"
+        },
+        "params": {
+          "resolution": "1K",
+          "aspectRatio": "1:1"
+        }
+      }
+    },
+    {
+      "id": "bb170908-ad55-4b63-a455-2874670f8224",
+      "type": "audio",
+      "position": {
+        "x": 656,
+        "y": 96
+      },
+      "title": "hit normal",
+      "data": {
+        "kind": "sound-effect",
+        "prompt": "Punchy melee combat hit impact: sharp thunk with short crunchy transient and low thump body, arcade game style, 0.4 seconds",
+        "params": {
+          "durationSeconds": 0.4
+        }
+      }
+    },
+    {
+      "id": "5aba2c02-89dc-45da-84eb-d34464a8b3c0",
+      "type": "audio",
+      "position": {
+        "x": 1216,
+        "y": 96
+      },
+      "title": "test hit flesh",
+      "data": {
+        "kind": "sound-effect",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "eleven_text_to_sound_v3"
+        },
+        "prompt": "heavy flesh impact punch on a body, wet thud with sharp transient click, short single hit, no music, no reverb tail",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 1.5
+        },
+        "assetId": "47e2b286-3833-4832-812e-96e3ed476469"
+      }
+    },
+    {
+      "id": "15acde5e-228e-40c3-b1e9-250c6b48f464",
+      "type": "audio",
+      "position": {
+        "x": 1776,
+        "y": 96
+      },
+      "title": "gen hit armor",
+      "data": {
+        "kind": "sound-effect",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "eleven_text_to_sound_v3"
+        },
+        "prompt": "punch hitting a guard, dull armored thud with faint metallic ring, short single impact, no music",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 1.5
+        },
+        "assetId": "4818406f-8a52-4e09-a3ca-fff2181c7da7"
+      }
+    },
+    {
+      "id": "0b798d08-af2c-409c-a7a6-5e593c2be153",
+      "type": "audio",
+      "position": {
+        "x": 2336,
+        "y": 96
+      },
+      "title": "gen hit light",
+      "data": {
+        "kind": "sound-effect",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "eleven_text_to_sound_v3"
+        },
+        "prompt": "quick light punch impact, snappy short thud, single hit, no music",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 1
+        },
+        "assetId": "b6b5c72d-8a44-4aef-bec0-e3673f48defa"
+      }
+    },
+    {
+      "id": "14a8c294-6db4-4c1f-8d21-dd4d963d75d8",
+      "type": "audio",
+      "position": {
+        "x": 2896,
+        "y": 96
+      },
+      "title": "gen crit armor break",
+      "data": {
+        "kind": "sound-effect",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "eleven_text_to_sound_v3"
+        },
+        "prompt": "powerful armor-breaking hit, metal clang tearing into crunch, heavy elite enemy impact, no music",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 2
+        },
+        "assetId": "a4202a03-9720-4f99-aee6-1c99de5d5f26"
+      }
+    },
+    {
+      "id": "2e852a32-2579-47da-8bdd-af9ef8c45b75",
+      "type": "audio",
+      "position": {
+        "x": 3456,
+        "y": 96
+      },
+      "title": "gen kill body fall",
+      "data": {
+        "kind": "sound-effect",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "eleven_text_to_sound_v3"
+        },
+        "prompt": "human body collapsing limp onto concrete, bone crack and wet squish, single death, no music",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 2
+        },
+        "assetId": "4b222e7f-ef1b-43db-b017-8435e1bcc6d1"
+      }
+    },
+    {
+      "id": "7187aab0-97f5-4248-8dc0-9ae5636d5be9",
+      "type": "audio",
+      "position": {
+        "x": 4016,
+        "y": 96
+      },
+      "title": "gen kill creature",
+      "data": {
+        "kind": "sound-effect",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "eleven_text_to_sound_v3"
+        },
+        "prompt": "creature dying, guttural collapse into growl, wet choking, single death, no music",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 2
+        },
+        "assetId": "dca9fac2-5a40-46d9-9c80-9d59ab56361b"
+      }
+    },
+    {
+      "id": "3be00c2e-689b-43df-bc1d-7db2645823ab",
+      "type": "audio",
+      "position": {
+        "x": 4576,
+        "y": 96
+      },
+      "title": "gen boss death",
+      "data": {
+        "kind": "sound-effect",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "eleven_text_to_sound_v3"
+        },
+        "prompt": "massive monster roar and collapse, huge creature dying to the ground, cinematic, no music",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 3
+        },
+        "assetId": "d247de2f-61a5-4b42-81de-129ea086870d"
+      }
+    },
+    {
+      "id": "a93589fb-1a56-42ed-ab68-52a97c075f46",
+      "type": "audio",
+      "position": {
+        "x": 5136,
+        "y": 96
+      },
+      "title": "gen mob rusher growl",
+      "data": {
+        "kind": "sound-effect",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "eleven_text_to_sound_v3"
+        },
+        "prompt": "zombie-like pursuer growl, low guttural aggressive vocalization, short, no music",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 2
+        },
+        "assetId": "6358f3c6-756f-4426-8d08-d638991517c1"
+      }
+    },
+    {
+      "id": "eacbb5eb-c28f-457e-bdd6-765b4c8da5cb",
+      "type": "audio",
+      "position": {
+        "x": 5696,
+        "y": 96
+      },
+      "title": "gen mob swarm screech",
+      "data": {
+        "kind": "sound-effect",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "eleven_text_to_sound_v3"
+        },
+        "prompt": "fast insect-like creature screeching and chittering, panicked, short, no music",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 1.5
+        },
+        "assetId": "9e9b40fd-073e-46e8-a2be-bb6b56a28be9"
+      }
+    },
+    {
+      "id": "de9fda0d-b121-4a94-850e-ccd20903e1dd",
+      "type": "audio",
+      "position": {
+        "x": 6256,
+        "y": 96
+      },
+      "title": "gen enemy rifle distant",
+      "data": {
+        "kind": "sound-effect",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "eleven_text_to_sound_v3"
+        },
+        "prompt": "distant rifle shot echoing across a concrete street, sharp crack with long tail, no music",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 2
+        },
+        "assetId": "937dd75d-7d61-4e26-803a-7b8e9734d264"
+      }
+    },
+    {
+      "id": "6b336fe0-bd9e-4723-9e29-63ce6243d878",
+      "type": "audio",
+      "position": {
+        "x": 6816,
+        "y": 96
+      },
+      "title": "gen core alarm",
+      "data": {
+        "kind": "sound-effect",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "eleven_text_to_sound_v3"
+        },
+        "prompt": "industrial alarm klaxon, two-tone warning siren for critical damage, harsh mechanical, no music",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 3
+        },
+        "assetId": "08af09bb-2172-41ec-84f5-eb51b87448f5"
+      }
+    },
+    {
+      "id": "124417b8-1249-4caa-9943-4892e501bf17",
+      "type": "audio",
+      "position": {
+        "x": 7376,
+        "y": 96
+      },
+      "title": "gen explosion debris",
+      "data": {
+        "kind": "sound-effect",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "eleven_text_to_sound_v3"
+        },
+        "prompt": "explosion with debris chunks and glass shattering, street level, powerful but not huge, no music",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 2.5
+        },
+        "assetId": "e0f2fed0-b731-4958-beff-c794def19020"
+      }
+    },
+    {
+      "id": "3b6ffba5-8ace-4ac0-a707-a7e5c0fd9f78",
+      "type": "audio",
+      "position": {
+        "x": 7936,
+        "y": 96
+      },
+      "title": "gen pickup chime",
+      "data": {
+        "kind": "sound-effect",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "eleven_text_to_sound_v3"
+        },
+        "prompt": "small metal coin pickup chime, bright clean single note, satisfying, no music",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 1
+        },
+        "assetId": "215bf8fa-f9fe-44b3-bcb9-4e2d0226a541"
+      }
+    },
+    {
+      "id": "a84c0334-f4c8-44ce-ac5f-833204d922e5",
+      "type": "audio",
+      "position": {
+        "x": 8496,
+        "y": 96
+      },
+      "title": "gen levelup fanfare",
+      "data": {
+        "kind": "sound-effect",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "eleven_text_to_sound_v3"
+        },
+        "prompt": "rising triumphant arpeggio chime, level up reward, bright bell tones, short, no drums",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 2.5
+        },
+        "assetId": "933a053c-09e7-47f7-9e4a-5e18b3b47889"
+      }
+    },
+    {
+      "id": "32759809-84a9-4bc8-a982-ffa0e1f2d58d",
+      "type": "audio",
+      "position": {
+        "x": 9056,
+        "y": 96
+      },
+      "title": "gen crowd cheer",
+      "data": {
+        "kind": "sound-effect",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "eleven_text_to_sound_v3"
+        },
+        "prompt": "distant crowd cheer swell, stadium crowd celebrating briefly, far away, no music",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 3
+        },
+        "assetId": "519da325-257e-45d1-8633-98f60bfa9b5b"
+      }
+    },
+    {
+      "id": "251a74fb-246f-48d2-805a-085e44aaffcf",
+      "type": "audio",
+      "position": {
+        "x": 9616,
+        "y": 96
+      },
+      "title": "gen boss incoming",
+      "data": {
+        "kind": "sound-effect",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "eleven_text_to_sound_v3"
+        },
+        "prompt": "ominous low horn drone swelling with distant approaching crowd rumble, threat incoming, cinematic, no music",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 4
+        },
+        "assetId": "d6b328f7-3864-471f-ad49-91d14309416e"
+      }
+    },
+    {
+      "id": "2420d3bd-896b-46e8-a441-23de5e083794",
+      "type": "audio",
+      "position": {
+        "x": 10176,
+        "y": 96
+      },
+      "title": "gen ui click",
+      "data": {
+        "kind": "sound-effect",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "eleven_text_to_sound_v3"
+        },
+        "prompt": "crisp soft UI click for a menu button, short clean tick, no music",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 0.8
+        },
+        "assetId": "2b3c1071-3bc4-43b0-9fce-d4270b0364f0"
+      }
+    },
+    {
+      "id": "d668934b-abb2-4263-99ac-1e6825488d50",
+      "type": "audio",
+      "position": {
+        "x": 10736,
+        "y": 96
+      },
+      "title": "gen swing whoosh",
+      "data": {
+        "kind": "sound-effect",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "eleven_text_to_sound_v3"
+        },
+        "prompt": "fast whoosh of a blade cutting through air, single swing, no music",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 1
+        },
+        "assetId": "1a938d4f-6885-4af0-9d8e-e5b982f68c55"
+      }
+    },
+    {
+      "id": "dfcc5612-b27d-4a8a-8f60-8a4b32a2ed87",
+      "type": "audio",
+      "position": {
+        "x": 11296,
+        "y": 96
+      },
+      "title": "gen pistol shot",
+      "data": {
+        "kind": "sound-effect",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "eleven_text_to_sound_v3"
+        },
+        "prompt": "close punchy pistol shot, sharp snap and mechanical click, single shot, no music",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 1
+        },
+        "assetId": "9fea23ae-4517-4550-8407-0cb53f6d57de"
+      }
+    },
+    {
+      "id": "277c4975-5e5a-4457-acba-331a2052d5ec",
+      "type": "audio",
+      "position": {
+        "x": 11856,
+        "y": 96
+      },
+      "title": "bgm battle dark industrial",
+      "data": {
+        "kind": "music",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "music_v2_5"
+        },
+        "prompt": "dark industrial cyberpunk survival game loop, driving tense percussion, deep pulsing bass, distant metallic textures, relentless forward motion, 120 BPM, instrumental, no vocals",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 60,
+          "instrumental": true
+        }
+      }
+    },
+    {
+      "id": "fb536a57-0c37-443f-a09a-3fb706597577",
+      "type": "audio",
+      "position": {
+        "x": 12416,
+        "y": 96
+      },
+      "title": "bgm boss epic",
+      "data": {
+        "kind": "music",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "music_v2_5"
+        },
+        "prompt": "epic boss battle theme, heavy taiko drums, aggressive brass stabs, dissonant strings, building intensity, 140 BPM, instrumental, no vocals",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 60,
+          "instrumental": true
+        }
+      }
+    },
+    {
+      "id": "0cb1732a-8dd3-4c20-bbc1-150f1fad4793",
+      "type": "audio",
+      "position": {
+        "x": 12976,
+        "y": 96
+      },
+      "title": "gen tower shot",
+      "data": {
+        "kind": "sound-effect",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "eleven_text_to_sound_v3"
+        },
+        "prompt": "heavy industrial turret launcher firing a shell, deep thump with mechanical clank, single shot, no music",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 1.5
+        },
+        "assetId": "92edee76-e10c-4843-85a9-fde033dba35b"
+      }
+    },
+    {
+      "id": "1578dd6f-b38b-42f1-8cb2-457390b50de5",
+      "type": "audio",
+      "position": {
+        "x": 13536,
+        "y": 96
+      },
+      "title": "gen minion shot",
+      "data": {
+        "kind": "sound-effect",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "eleven_text_to_sound_v3"
+        },
+        "prompt": "suppressed pistol shot from a short distance, dry muffled snap, single shot, no music",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 1
+        },
+        "assetId": "32db7275-613c-4dcd-a977-12bef0c62d30"
+      }
+    },
+    {
+      "id": "ce5acefd-14bb-48c4-9ae9-7845cddd4a91",
+      "type": "audio",
+      "position": {
+        "x": 14096,
+        "y": 96
+      },
+      "title": "gen player down",
+      "data": {
+        "kind": "sound-effect",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "eleven_text_to_sound_v3"
+        },
+        "prompt": "armored guard knocked down hard onto concrete, heavy body fall with gear clatter and short pained grunt, single impact, no music",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 2
+        },
+        "assetId": "f75e9d9f-106c-4ebe-8b70-9f19fb83fffa"
+      }
+    },
+    {
+      "id": "166cdd3c-c3c6-4878-8039-09b96cadc588",
+      "type": "audio",
+      "position": {
+        "x": 14656,
+        "y": 96
+      },
+      "title": "gen evade",
+      "data": {
+        "kind": "sound-effect",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "eleven_text_to_sound_v3"
+        },
+        "prompt": "fast evasive sidestep, cloth and leather rustle with quick foot scuff, short, no music",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 1
+        },
+        "assetId": "a4eb8a44-187c-469b-93ff-e1b003f247e4"
+      }
+    },
+    {
+      "id": "625cd0da-d7f8-4f5f-aa2f-01654573ed7d",
+      "type": "audio",
+      "position": {
+        "x": 15216,
+        "y": 96
+      },
+      "title": "gen sell",
+      "data": {
+        "kind": "sound-effect",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "eleven_text_to_sound_v3"
+        },
+        "prompt": "selling scrap metal for coins, few metal tokens dropped on a counter, short, no music",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 1.2
+        },
+        "assetId": "cc61acb4-182d-441b-87ab-6f0cec6a4741"
+      }
+    },
+    {
+      "id": "63e76ad3-6a64-40f0-9811-1e4294b997e4",
+      "type": "audio",
+      "position": {
+        "x": 15776,
+        "y": 96
+      },
+      "title": "gen rare pickup",
+      "data": {
+        "kind": "sound-effect",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "eleven_text_to_sound_v3"
+        },
+        "prompt": "rare valuable item pickup, bright shimmering sparkle with glassy bell, short reward, no music",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 1.5
+        },
+        "assetId": "745bcb50-ca32-4375-bcfd-4e7e7847f0be"
+      }
+    },
+    {
+      "id": "9f61e252-193a-441d-8fc3-32c883d94d22",
+      "type": "audio",
+      "position": {
+        "x": 16336,
+        "y": 96
+      },
+      "title": "gen core repair",
+      "data": {
+        "kind": "sound-effect",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "eleven_text_to_sound_v3"
+        },
+        "prompt": "powerful core system rebooting and stabilizing, deep hum rising to a clean steady tone, reassuring mechanical, no music",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 2.5
+        },
+        "assetId": "bbc139e8-ad2f-4fa5-8d21-0de1ca45bd4d"
+      }
+    },
+    {
+      "id": "5df8eea5-cbd4-4e15-a340-847e47763a25",
+      "type": "audio",
+      "position": {
+        "x": 16896,
+        "y": 96
+      },
+      "title": "gen countdown",
+      "data": {
+        "kind": "sound-effect",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "eleven_text_to_sound_v3"
+        },
+        "prompt": "tense countdown ticks before a wave starts, mechanical clock ticking with rising urgency, short, no music",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 2.5
+        },
+        "assetId": "48988ac5-f508-42fd-9c6d-f41341176036"
+      }
+    },
+    {
+      "id": "3250b835-4e3d-47b7-a87d-aad80ce0120c",
+      "type": "audio",
+      "position": {
+        "x": 17456,
+        "y": 96
+      },
+      "title": "gen ui hover",
+      "data": {
+        "kind": "sound-effect",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "eleven_text_to_sound_v3"
+        },
+        "prompt": "subtle interface hover tick, very soft muted click, single, no music",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 0.6
+        },
+        "assetId": "a09e5bb9-4fb6-447e-bf54-95fb54f0fd3b"
+      }
+    },
+    {
+      "id": "c3bcd6b0-50ac-41a3-83b5-ea242559f71a",
+      "type": "audio",
+      "position": {
+        "x": 18016,
+        "y": 96
+      },
+      "title": "gen gate close",
+      "data": {
+        "kind": "sound-effect",
+        "model": {
+          "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+          "id": "eleven_text_to_sound_v3"
+        },
+        "prompt": "heavy reinforced concrete gate slamming shut, deep metal clang with hydraulic hiss, single, no music",
+        "params": {
+          "output": {
+            "format": "mp3"
+          },
+          "durationSeconds": 2
+        },
+        "assetId": "64be8a2c-8ade-4507-85ad-fbacb9e3724a"
+      }
+    },
+    {
+      "id": "document-c60e9f06",
+      "type": "document",
+      "position": {
+        "x": 18576,
+        "y": 96
+      },
+      "title": "素材生產規格（KKPark 3D）",
+      "data": {
+        "documentId": "ab498dcb-55a7-4b1d-9fd5-ec74687ab4b6"
+      }
+    }
+  ],
+  "edges": [],
+  "id": "32b6285d-ff31-48e9-9a31-8e293a0227e5"
+}

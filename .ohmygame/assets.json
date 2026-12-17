@@ -1,0 +1,795 @@
+{
+  "version": 2,
+  "assets": {
+    "47e2b286-3833-4832-812e-96e3ed476469": {
+      "name": "heavy-flesh-impact-punch-on-a-body-wet-t.mp3",
+      "path": ".ohmygame/media/generated/heavy-flesh-impact-punch-on-a-body-wet-t.mp3",
+      "origin": "generated",
+      "purpose": "asset",
+      "prompt": "heavy flesh impact punch on a body, wet thud with sharp transient click, short single hit, no music, no reverb tail",
+      "audio": {
+        "metadata": {
+          "durationMs": 1515,
+          "sampleRate": 44100,
+          "channels": 2,
+          "codec": "mp3"
+        },
+        "request": {
+          "output": {
+            "format": "mp3"
+          },
+          "prompt": "heavy flesh impact punch on a body, wet thud with sharp transient click, short single hit, no music, no reverb tail",
+          "kind": "sound-effect",
+          "model": {
+            "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+            "id": "eleven_text_to_sound_v3"
+          },
+          "durationSeconds": 1.5
+        }
+      }
+    },
+    "4818406f-8a52-4e09-a3ca-fff2181c7da7": {
+      "name": "punch-hitting-a-guard-dull-armored-thud.mp3",
+      "path": ".ohmygame/media/generated/punch-hitting-a-guard-dull-armored-thud.mp3",
+      "origin": "generated",
+      "purpose": "asset",
+      "prompt": "punch hitting a guard, dull armored thud with faint metallic ring, short single impact, no music",
+      "audio": {
+        "metadata": {
+          "durationMs": 1515,
+          "sampleRate": 44100,
+          "channels": 2,
+          "codec": "mp3"
+        },
+        "request": {
+          "output": {
+            "format": "mp3"
+          },
+          "prompt": "punch hitting a guard, dull armored thud with faint metallic ring, short single impact, no music",
+          "kind": "sound-effect",
+          "model": {
+            "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+            "id": "eleven_text_to_sound_v3"
+          },
+          "durationSeconds": 1.5
+        }
+      }
+    },
+    "b6b5c72d-8a44-4aef-bec0-e3673f48defa": {
+      "name": "quick-light-punch-impact-snappy-short-th.mp3",
+      "path": ".ohmygame/media/generated/quick-light-punch-impact-snappy-short-th.mp3",
+      "origin": "generated",
+      "purpose": "asset",
+      "prompt": "quick light punch impact, snappy short thud, single hit, no music",
+      "audio": {
+        "metadata": {
+          "durationMs": 1045,
+          "sampleRate": 44100,
+          "channels": 2,
+          "codec": "mp3"
+        },
+        "request": {
+          "output": {
+            "format": "mp3"
+          },
+          "prompt": "quick light punch impact, snappy short thud, single hit, no music",
+          "kind": "sound-effect",
+          "model": {
+            "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+            "id": "eleven_text_to_sound_v3"
+          },
+          "durationSeconds": 1
+        }
+      }
+    },
+    "a4202a03-9720-4f99-aee6-1c99de5d5f26": {
+      "name": "powerful-armor-breaking-hit-metal-clang.mp3",
+      "path": ".ohmygame/media/generated/powerful-armor-breaking-hit-metal-clang.mp3",
+      "origin": "generated",
+      "purpose": "asset",
+      "prompt": "powerful armor-breaking hit, metal clang tearing into crunch, heavy elite enemy impact, no music",
+      "audio": {
+        "metadata": {
+          "durationMs": 2038,
+          "sampleRate": 44100,
+          "channels": 2,
+          "codec": "mp3"
+        },
+        "request": {
+          "output": {
+            "format": "mp3"
+          },
+          "prompt": "powerful armor-breaking hit, metal clang tearing into crunch, heavy elite enemy impact, no music",
+          "kind": "sound-effect",
+          "model": {
+            "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+            "id": "eleven_text_to_sound_v3"
+          },
+          "durationSeconds": 2
+        }
+      }
+    },
+    "4b222e7f-ef1b-43db-b017-8435e1bcc6d1": {
+      "name": "human-body-collapsing-limp-onto-concrete.mp3",
+      "path": ".ohmygame/media/generated/human-body-collapsing-limp-onto-concrete.mp3",
+      "origin": "generated",
+      "purpose": "asset",
+      "prompt": "human body collapsing limp onto concrete, bone crack and wet squish, single death, no music",
+      "audio": {
+        "metadata": {
+          "durationMs": 2038,
+          "sampleRate": 44100,
+          "channels": 2,
+          "codec": "mp3"
+        },
+        "request": {
+          "output": {
+            "format": "mp3"
+          },
+          "prompt": "human body collapsing limp onto concrete, bone crack and wet squish, single death, no music",
+          "kind": "sound-effect",
+          "model": {
+            "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+            "id": "eleven_text_to_sound_v3"
+          },
+          "durationSeconds": 2
+        }
+      }
+    },
+    "dca9fac2-5a40-46d9-9c80-9d59ab56361b": {
+      "name": "creature-dying-guttural-collapse-into-gr.mp3",
+      "path": ".ohmygame/media/generated/creature-dying-guttural-collapse-into-gr.mp3",
+      "origin": "generated",
+      "purpose": "asset",
+      "prompt": "creature dying, guttural collapse into growl, wet choking, single death, no music",
+      "audio": {
+        "metadata": {
+          "durationMs": 2038,
+          "sampleRate": 44100,
+          "channels": 2,
+          "codec": "mp3"
+        },
+        "request": {
+          "output": {
+            "format": "mp3"
+          },
+          "prompt": "creature dying, guttural collapse into growl, wet choking, single death, no music",
+          "kind": "sound-effect",
+          "model": {
+            "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+            "id": "eleven_text_to_sound_v3"
+          },
+          "durationSeconds": 2
+        }
+      }
+    },
+    "d247de2f-61a5-4b42-81de-129ea086870d": {
+      "name": "massive-monster-roar-and-collapse-huge-c.mp3",
+      "path": ".ohmygame/media/generated/massive-monster-roar-and-collapse-huge-c.mp3",
+      "origin": "generated",
+      "purpose": "asset",
+      "prompt": "massive monster roar and collapse, huge creature dying to the ground, cinematic, no music",
+      "audio": {
+        "metadata": {
+          "durationMs": 3030,
+          "sampleRate": 44100,
+          "channels": 2,
+          "codec": "mp3"
+        },
+        "request": {
+          "output": {
+            "format": "mp3"
+          },
+          "prompt": "massive monster roar and collapse, huge creature dying to the ground, cinematic, no music",
+          "kind": "sound-effect",
+          "model": {
+            "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+            "id": "eleven_text_to_sound_v3"
+          },
+          "durationSeconds": 3
+        }
+      }
+    },
+    "6358f3c6-756f-4426-8d08-d638991517c1": {
+      "name": "zombie-like-pursuer-growl-low-guttural-a.mp3",
+      "path": ".ohmygame/media/generated/zombie-like-pursuer-growl-low-guttural-a.mp3",
+      "origin": "generated",
+      "purpose": "asset",
+      "prompt": "zombie-like pursuer growl, low guttural aggressive vocalization, short, no music",
+      "audio": {
+        "metadata": {
+          "durationMs": 2038,
+          "sampleRate": 44100,
+          "channels": 2,
+          "codec": "mp3"
+        },
+        "request": {
+          "output": {
+            "format": "mp3"
+          },
+          "prompt": "zombie-like pursuer growl, low guttural aggressive vocalization, short, no music",
+          "kind": "sound-effect",
+          "model": {
+            "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+            "id": "eleven_text_to_sound_v3"
+          },
+          "durationSeconds": 2
+        }
+      }
+    },
+    "9e9b40fd-073e-46e8-a2be-bb6b56a28be9": {
+      "name": "fast-insect-like-creature-screeching-and.mp3",
+      "path": ".ohmygame/media/generated/fast-insect-like-creature-screeching-and.mp3",
+      "origin": "generated",
+      "purpose": "asset",
+      "prompt": "fast insect-like creature screeching and chittering, panicked, short, no music",
+      "audio": {
+        "metadata": {
+          "durationMs": 1515,
+          "sampleRate": 44100,
+          "channels": 2,
+          "codec": "mp3"
+        },
+        "request": {
+          "output": {
+            "format": "mp3"
+          },
+          "prompt": "fast insect-like creature screeching and chittering, panicked, short, no music",
+          "kind": "sound-effect",
+          "model": {
+            "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+            "id": "eleven_text_to_sound_v3"
+          },
+          "durationSeconds": 1.5
+        }
+      }
+    },
+    "937dd75d-7d61-4e26-803a-7b8e9734d264": {
+      "name": "distant-rifle-shot-echoing-across-a-conc.mp3",
+      "path": ".ohmygame/media/generated/distant-rifle-shot-echoing-across-a-conc.mp3",
+      "origin": "generated",
+      "purpose": "asset",
+      "prompt": "distant rifle shot echoing across a concrete street, sharp crack with long tail, no music",
+      "audio": {
+        "metadata": {
+          "durationMs": 2038,
+          "sampleRate": 44100,
+          "channels": 2,
+          "codec": "mp3"
+        },
+        "request": {
+          "output": {
+            "format": "mp3"
+          },
+          "prompt": "distant rifle shot echoing across a concrete street, sharp crack with long tail, no music",
+          "kind": "sound-effect",
+          "model": {
+            "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+            "id": "eleven_text_to_sound_v3"
+          },
+          "durationSeconds": 2
+        }
+      }
+    },
+    "08af09bb-2172-41ec-84f5-eb51b87448f5": {
+      "name": "industrial-alarm-klaxon-two-tone-warning.mp3",
+      "path": ".ohmygame/media/generated/industrial-alarm-klaxon-two-tone-warning.mp3",
+      "origin": "generated",
+      "purpose": "asset",
+      "prompt": "industrial alarm klaxon, two-tone warning siren for critical damage, harsh mechanical, no music",
+      "audio": {
+        "metadata": {
+          "durationMs": 3030,
+          "sampleRate": 44100,
+          "channels": 2,
+          "codec": "mp3"
+        },
+        "request": {
+          "output": {
+            "format": "mp3"
+          },
+          "prompt": "industrial alarm klaxon, two-tone warning siren for critical damage, harsh mechanical, no music",
+          "kind": "sound-effect",
+          "model": {
+            "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+            "id": "eleven_text_to_sound_v3"
+          },
+          "durationSeconds": 3
+        }
+      }
+    },
+    "e0f2fed0-b731-4958-beff-c794def19020": {
+      "name": "explosion-with-debris-chunks-and-glass-s.mp3",
+      "path": ".ohmygame/media/generated/explosion-with-debris-chunks-and-glass-s.mp3",
+      "origin": "generated",
+      "purpose": "asset",
+      "prompt": "explosion with debris chunks and glass shattering, street level, powerful but not huge, no music",
+      "audio": {
+        "metadata": {
+          "durationMs": 2508,
+          "sampleRate": 44100,
+          "channels": 2,
+          "codec": "mp3"
+        },
+        "request": {
+          "output": {
+            "format": "mp3"
+          },
+          "prompt": "explosion with debris chunks and glass shattering, street level, powerful but not huge, no music",
+          "kind": "sound-effect",
+          "model": {
+            "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+            "id": "eleven_text_to_sound_v3"
+          },
+          "durationSeconds": 2.5
+        }
+      }
+    },
+    "215bf8fa-f9fe-44b3-bcb9-4e2d0226a541": {
+      "name": "small-metal-coin-pickup-chime-bright-cle.mp3",
+      "path": ".ohmygame/media/generated/small-metal-coin-pickup-chime-bright-cle.mp3",
+      "origin": "generated",
+      "purpose": "asset",
+      "prompt": "small metal coin pickup chime, bright clean single note, satisfying, no music",
+      "audio": {
+        "metadata": {
+          "durationMs": 1045,
+          "sampleRate": 44100,
+          "channels": 2,
+          "codec": "mp3"
+        },
+        "request": {
+          "output": {
+            "format": "mp3"
+          },
+          "prompt": "small metal coin pickup chime, bright clean single note, satisfying, no music",
+          "kind": "sound-effect",
+          "model": {
+            "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+            "id": "eleven_text_to_sound_v3"
+          },
+          "durationSeconds": 1
+        }
+      }
+    },
+    "933a053c-09e7-47f7-9e4a-5e18b3b47889": {
+      "name": "rising-triumphant-arpeggio-chime-level-u.mp3",
+      "path": ".ohmygame/media/generated/rising-triumphant-arpeggio-chime-level-u.mp3",
+      "origin": "generated",
+      "purpose": "asset",
+      "prompt": "rising triumphant arpeggio chime, level up reward, bright bell tones, short, no drums",
+      "audio": {
+        "metadata": {
+          "durationMs": 2508,
+          "sampleRate": 44100,
+          "channels": 2,
+          "codec": "mp3"
+        },
+        "request": {
+          "output": {
+            "format": "mp3"
+          },
+          "prompt": "rising triumphant arpeggio chime, level up reward, bright bell tones, short, no drums",
+          "kind": "sound-effect",
+          "model": {
+            "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+            "id": "eleven_text_to_sound_v3"
+          },
+          "durationSeconds": 2.5
+        }
+      }
+    },
+    "519da325-257e-45d1-8633-98f60bfa9b5b": {
+      "name": "distant-crowd-cheer-swell-stadium-crowd.mp3",
+      "path": ".ohmygame/media/generated/distant-crowd-cheer-swell-stadium-crowd.mp3",
+      "origin": "generated",
+      "purpose": "asset",
+      "prompt": "distant crowd cheer swell, stadium crowd celebrating briefly, far away, no music",
+      "audio": {
+        "metadata": {
+          "durationMs": 3030,
+          "sampleRate": 44100,
+          "channels": 2,
+          "codec": "mp3"
+        },
+        "request": {
+          "output": {
+            "format": "mp3"
+          },
+          "prompt": "distant crowd cheer swell, stadium crowd celebrating briefly, far away, no music",
+          "kind": "sound-effect",
+          "model": {
+            "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+            "id": "eleven_text_to_sound_v3"
+          },
+          "durationSeconds": 3
+        }
+      }
+    },
+    "d6b328f7-3864-471f-ad49-91d14309416e": {
+      "name": "ominous-low-horn-drone-swelling-with-dis.mp3",
+      "path": ".ohmygame/media/generated/ominous-low-horn-drone-swelling-with-dis.mp3",
+      "origin": "generated",
+      "purpose": "asset",
+      "prompt": "ominous low horn drone swelling with distant approaching crowd rumble, threat incoming, cinematic, no music",
+      "audio": {
+        "metadata": {
+          "durationMs": 4049,
+          "sampleRate": 44100,
+          "channels": 2,
+          "codec": "mp3"
+        },
+        "request": {
+          "output": {
+            "format": "mp3"
+          },
+          "prompt": "ominous low horn drone swelling with distant approaching crowd rumble, threat incoming, cinematic, no music",
+          "kind": "sound-effect",
+          "model": {
+            "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+            "id": "eleven_text_to_sound_v3"
+          },
+          "durationSeconds": 4
+        }
+      }
+    },
+    "2b3c1071-3bc4-43b0-9fce-d4270b0364f0": {
+      "name": "crisp-soft-UI-click-for-a-menu-button-sh.mp3",
+      "path": ".ohmygame/media/generated/crisp-soft-UI-click-for-a-menu-button-sh.mp3",
+      "origin": "generated",
+      "purpose": "asset",
+      "prompt": "crisp soft UI click for a menu button, short clean tick, no music",
+      "audio": {
+        "metadata": {
+          "durationMs": 836,
+          "sampleRate": 44100,
+          "channels": 2,
+          "codec": "mp3"
+        },
+        "request": {
+          "output": {
+            "format": "mp3"
+          },
+          "prompt": "crisp soft UI click for a menu button, short clean tick, no music",
+          "kind": "sound-effect",
+          "model": {
+            "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+            "id": "eleven_text_to_sound_v3"
+          },
+          "durationSeconds": 0.8
+        }
+      }
+    },
+    "1a938d4f-6885-4af0-9d8e-e5b982f68c55": {
+      "name": "fast-whoosh-of-a-blade-cutting-through-a.mp3",
+      "path": ".ohmygame/media/generated/fast-whoosh-of-a-blade-cutting-through-a.mp3",
+      "origin": "generated",
+      "purpose": "asset",
+      "prompt": "fast whoosh of a blade cutting through air, single swing, no music",
+      "audio": {
+        "metadata": {
+          "durationMs": 1045,
+          "sampleRate": 44100,
+          "channels": 2,
+          "codec": "mp3"
+        },
+        "request": {
+          "output": {
+            "format": "mp3"
+          },
+          "prompt": "fast whoosh of a blade cutting through air, single swing, no music",
+          "kind": "sound-effect",
+          "model": {
+            "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+            "id": "eleven_text_to_sound_v3"
+          },
+          "durationSeconds": 1
+        }
+      }
+    },
+    "9fea23ae-4517-4550-8407-0cb53f6d57de": {
+      "name": "close-punchy-pistol-shot-sharp-snap-and.mp3",
+      "path": ".ohmygame/media/generated/close-punchy-pistol-shot-sharp-snap-and.mp3",
+      "origin": "generated",
+      "purpose": "asset",
+      "prompt": "close punchy pistol shot, sharp snap and mechanical click, single shot, no music",
+      "audio": {
+        "metadata": {
+          "durationMs": 1045,
+          "sampleRate": 44100,
+          "channels": 2,
+          "codec": "mp3"
+        },
+        "request": {
+          "output": {
+            "format": "mp3"
+          },
+          "prompt": "close punchy pistol shot, sharp snap and mechanical click, single shot, no music",
+          "kind": "sound-effect",
+          "model": {
+            "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+            "id": "eleven_text_to_sound_v3"
+          },
+          "durationSeconds": 1
+        }
+      }
+    },
+    "92edee76-e10c-4843-85a9-fde033dba35b": {
+      "name": "heavy-industrial-turret-launcher-firing.mp3",
+      "path": ".ohmygame/media/generated/heavy-industrial-turret-launcher-firing.mp3",
+      "origin": "generated",
+      "purpose": "asset",
+      "prompt": "heavy industrial turret launcher firing a shell, deep thump with mechanical clank, single shot, no music",
+      "audio": {
+        "metadata": {
+          "durationMs": 1515,
+          "sampleRate": 44100,
+          "channels": 2,
+          "codec": "mp3"
+        },
+        "request": {
+          "output": {
+            "format": "mp3"
+          },
+          "prompt": "heavy industrial turret launcher firing a shell, deep thump with mechanical clank, single shot, no music",
+          "kind": "sound-effect",
+          "model": {
+            "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+            "id": "eleven_text_to_sound_v3"
+          },
+          "durationSeconds": 1.5
+        }
+      }
+    },
+    "32db7275-613c-4dcd-a977-12bef0c62d30": {
+      "name": "suppressed-pistol-shot-from-a-short-dist.mp3",
+      "path": ".ohmygame/media/generated/suppressed-pistol-shot-from-a-short-dist.mp3",
+      "origin": "generated",
+      "purpose": "asset",
+      "prompt": "suppressed pistol shot from a short distance, dry muffled snap, single shot, no music",
+      "audio": {
+        "metadata": {
+          "durationMs": 1045,
+          "sampleRate": 44100,
+          "channels": 2,
+          "codec": "mp3"
+        },
+        "request": {
+          "output": {
+            "format": "mp3"
+          },
+          "prompt": "suppressed pistol shot from a short distance, dry muffled snap, single shot, no music",
+          "kind": "sound-effect",
+          "model": {
+            "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+            "id": "eleven_text_to_sound_v3"
+          },
+          "durationSeconds": 1
+        }
+      }
+    },
+    "f75e9d9f-106c-4ebe-8b70-9f19fb83fffa": {
+      "name": "armored-guard-knocked-down-hard-onto-con.mp3",
+      "path": ".ohmygame/media/generated/armored-guard-knocked-down-hard-onto-con.mp3",
+      "origin": "generated",
+      "purpose": "asset",
+      "prompt": "armored guard knocked down hard onto concrete, heavy body fall with gear clatter and short pained grunt, single impact, no music",
+      "audio": {
+        "metadata": {
+          "durationMs": 2038,
+          "sampleRate": 44100,
+          "channels": 2,
+          "codec": "mp3"
+        },
+        "request": {
+          "output": {
+            "format": "mp3"
+          },
+          "prompt": "armored guard knocked down hard onto concrete, heavy body fall with gear clatter and short pained grunt, single impact, no music",
+          "kind": "sound-effect",
+          "model": {
+            "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+            "id": "eleven_text_to_sound_v3"
+          },
+          "durationSeconds": 2
+        }
+      }
+    },
+    "a4eb8a44-187c-469b-93ff-e1b003f247e4": {
+      "name": "fast-evasive-sidestep-cloth-and-leather.mp3",
+      "path": ".ohmygame/media/generated/fast-evasive-sidestep-cloth-and-leather.mp3",
+      "origin": "generated",
+      "purpose": "asset",
+      "prompt": "fast evasive sidestep, cloth and leather rustle with quick foot scuff, short, no music",
+      "audio": {
+        "metadata": {
+          "durationMs": 1045,
+          "sampleRate": 44100,
+          "channels": 2,
+          "codec": "mp3"
+        },
+        "request": {
+          "output": {
+            "format": "mp3"
+          },
+          "prompt": "fast evasive sidestep, cloth and leather rustle with quick foot scuff, short, no music",
+          "kind": "sound-effect",
+          "model": {
+            "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+            "id": "eleven_text_to_sound_v3"
+          },
+          "durationSeconds": 1
+        }
+      }
+    },
+    "cc61acb4-182d-441b-87ab-6f0cec6a4741": {
+      "name": "selling-scrap-metal-for-coins-few-metal.mp3",
+      "path": ".ohmygame/media/generated/selling-scrap-metal-for-coins-few-metal.mp3",
+      "origin": "generated",
+      "purpose": "asset",
+      "prompt": "selling scrap metal for coins, few metal tokens dropped on a counter, short, no music",
+      "audio": {
+        "metadata": {
+          "durationMs": 1228,
+          "sampleRate": 44100,
+          "channels": 2,
+          "codec": "mp3"
+        },
+        "request": {
+          "output": {
+            "format": "mp3"
+          },
+          "prompt": "selling scrap metal for coins, few metal tokens dropped on a counter, short, no music",
+          "kind": "sound-effect",
+          "model": {
+            "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+            "id": "eleven_text_to_sound_v3"
+          },
+          "durationSeconds": 1.2
+        }
+      }
+    },
+    "745bcb50-ca32-4375-bcfd-4e7e7847f0be": {
+      "name": "rare-valuable-item-pickup-bright-shimmer.mp3",
+      "path": ".ohmygame/media/generated/rare-valuable-item-pickup-bright-shimmer.mp3",
+      "origin": "generated",
+      "purpose": "asset",
+      "prompt": "rare valuable item pickup, bright shimmering sparkle with glassy bell, short reward, no music",
+      "audio": {
+        "metadata": {
+          "durationMs": 1515,
+          "sampleRate": 44100,
+          "channels": 2,
+          "codec": "mp3"
+        },
+        "request": {
+          "output": {
+            "format": "mp3"
+          },
+          "prompt": "rare valuable item pickup, bright shimmering sparkle with glassy bell, short reward, no music",
+          "kind": "sound-effect",
+          "model": {
+            "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+            "id": "eleven_text_to_sound_v3"
+          },
+          "durationSeconds": 1.5
+        }
+      }
+    },
+    "bbc139e8-ad2f-4fa5-8d21-0de1ca45bd4d": {
+      "name": "powerful-core-system-rebooting-and-stabi.mp3",
+      "path": ".ohmygame/media/generated/powerful-core-system-rebooting-and-stabi.mp3",
+      "origin": "generated",
+      "purpose": "asset",
+      "prompt": "powerful core system rebooting and stabilizing, deep hum rising to a clean steady tone, reassuring mechanical, no music",
+      "audio": {
+        "metadata": {
+          "durationMs": 2508,
+          "sampleRate": 44100,
+          "channels": 2,
+          "codec": "mp3"
+        },
+        "request": {
+          "output": {
+            "format": "mp3"
+          },
+          "prompt": "powerful core system rebooting and stabilizing, deep hum rising to a clean steady tone, reassuring mechanical, no music",
+          "kind": "sound-effect",
+          "model": {
+            "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+            "id": "eleven_text_to_sound_v3"
+          },
+          "durationSeconds": 2.5
+        }
+      }
+    },
+    "48988ac5-f508-42fd-9c6d-f41341176036": {
+      "name": "tense-countdown-ticks-before-a-wave-star.mp3",
+      "path": ".ohmygame/media/generated/tense-countdown-ticks-before-a-wave-star.mp3",
+      "origin": "generated",
+      "purpose": "asset",
+      "prompt": "tense countdown ticks before a wave starts, mechanical clock ticking with rising urgency, short, no music",
+      "audio": {
+        "metadata": {
+          "durationMs": 2508,
+          "sampleRate": 44100,
+          "channels": 2,
+          "codec": "mp3"
+        },
+        "request": {
+          "output": {
+            "format": "mp3"
+          },
+          "prompt": "tense countdown ticks before a wave starts, mechanical clock ticking with rising urgency, short, no music",
+          "kind": "sound-effect",
+          "model": {
+            "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+            "id": "eleven_text_to_sound_v3"
+          },
+          "durationSeconds": 2.5
+        }
+      }
+    },
+    "a09e5bb9-4fb6-447e-bf54-95fb54f0fd3b": {
+      "name": "subtle-interface-hover-tick-very-soft-mu.mp3",
+      "path": ".ohmygame/media/generated/subtle-interface-hover-tick-very-soft-mu.mp3",
+      "origin": "generated",
+      "purpose": "asset",
+      "prompt": "subtle interface hover tick, very soft muted click, single, no music",
+      "audio": {
+        "metadata": {
+          "durationMs": 627,
+          "sampleRate": 44100,
+          "channels": 2,
+          "codec": "mp3"
+        },
+        "request": {
+          "output": {
+            "format": "mp3"
+          },
+          "prompt": "subtle interface hover tick, very soft muted click, single, no music",
+          "kind": "sound-effect",
+          "model": {
+            "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+            "id": "eleven_text_to_sound_v3"
+          },
+          "durationSeconds": 0.6
+        }
+      }
+    },
+    "64be8a2c-8ade-4507-85ad-fbacb9e3724a": {
+      "name": "heavy-reinforced-concrete-gate-slamming.mp3",
+      "path": ".ohmygame/media/generated/heavy-reinforced-concrete-gate-slamming.mp3",
+      "origin": "generated",
+      "purpose": "asset",
+      "prompt": "heavy reinforced concrete gate slamming shut, deep metal clang with hydraulic hiss, single, no music",
+      "audio": {
+        "metadata": {
+          "durationMs": 2038,
+          "sampleRate": 44100,
+          "channels": 2,
+          "codec": "mp3"
+        },
+        "request": {
+          "output": {
+            "format": "mp3"
+          },
+          "prompt": "heavy reinforced concrete gate slamming shut, deep metal clang with hydraulic hiss, single, no music",
+          "kind": "sound-effect",
+          "model": {
+            "provider": "plugin.ohmygame.elevenlabs.elevenlabs",
+            "id": "eleven_text_to_sound_v3"
+          },
+          "durationSeconds": 2
+        }
+      }
+    },
+    "5615dbf9-d00f-424d-89d7-362bc5790daf": {
+      "name": "test-connection-probe-simple-gray-box.png",
+      "path": ".ohmygame/media/generated/test-connection-probe-simple-gray-box.png",
+      "origin": "generated",
+      "purpose": "asset",
+      "prompt": "test connection probe, simple gray box"
+    }
+  }
+}
